@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartão de Perfil</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        .foto-redonda { 
+            width: 200px;   /* largura */
+            height: 200px;  /* altura */
+            border-radius: 50%; 
+            object-fit: cover; /* recorta e centraliza a imagem */
+            box-shadow: 0 4px 12px rgba(221, 79, 214, 0.884); /* sombra suave na imagem */
+            margin-bottom: 15px; /* espaço abaixo da imagem */
+        }
+    </style>
+
+</head>
+<body>
+    <div class="card">
+        <img src="imagens/minha-foto.jpg" alt="minha-foto" class="foto-redonda">
+        <h1>Samira Costa</h1>
+        <p>Aspirante a Desenvolvedora Front-End</p>
+        <div class="socials">
+            <a href="https://www.linkedin.com/in/samira-costa-3bb89a294/" target="_blank" rel="external">LinkedIn</a>
+            <a href="https://github.com/dev-samira"  target="_blank" rel="external">GitHub</a>
+        </div>
+    </div>
+</body>
+</html>
